@@ -1,0 +1,27 @@
+
+# Compiled firmware
+*.o
+*.d
+*.elf
+*.hex
+*.eep
+*.lss
+*.srec
+*.map
+
+# Microchip Studio build output
+Debug/
+Release/
+Debug.atsuo
+Release.atsuo
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

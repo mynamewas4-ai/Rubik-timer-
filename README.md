@@ -2,10 +2,10 @@
 This repository shows how to implement firmware of a DIY Rubit timer! Check my profile for hardware schematic and layout.
 
 1. How it works?
-   The firmware processes 3 tasks at once 
-     - Process states of your hands (both realesed, both pressed, one of two hands pressed) - while loop
-     - Multiplexing 7-digit display ~ 0.15ms timer1 interrupt
-     - Update the time count - 1ms timer1 interrupt
+   The firmware processes 3 tasks at once:
+     - Process states of your hands (both realesed, both pressed, one of two hands pressed) - while loop.
+     - Multiplexing 7-digit display ~ 0.15ms timer1 interrupt.
+     - Update the time count - 1ms timer1 interrupt.
    The "state machine diagram" and the visualiztions of task fucntions are shown below
       <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/2d5d88a1-6e8c-42b1-94b2-c192bc13ba49" />
      <img width="1260" height="701" alt="image" src="https://github.com/user-attachments/assets/22cfbcac-feb9-4ff7-a863-f2f70ce0ce77" />
